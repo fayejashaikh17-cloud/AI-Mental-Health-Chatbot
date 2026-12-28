@@ -90,7 +90,8 @@ const crisisResponse = `I'm really concerned about what you've shared, and I wan
 Please reach out to a mental health professional or crisis helpline right away:
 
 📞 **India Mental Health Crisis Support:**
-• **Kiran Mental Health Helpline**: 1800-599-0019 (Toll-free)
+• **Tele-MANAS**: 14416 (Toll-free, 24/7)
+• **Emergency**: 112
 • **AASRA Helpline**: 9820466726 (24/7)
 • **ICall Crisis Chat**: 9152987821 (WhatsApp available)
 • **VANDREVALA FOUNDATION Helpline**: 9999 77 6555
