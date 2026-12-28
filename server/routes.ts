@@ -113,7 +113,7 @@ async function callAIService(prompt: string, systemMessage: string, useJSON = fa
     return crisisResponse;
   }
 
-  const cacheKey = normalizeCacheKey(prompt);
+ const cacheKey = prompt;
   
   // 🚀 Check cache first
   if (responseCache.has(cacheKey)) {
@@ -123,10 +123,7 @@ async function callAIService(prompt: string, systemMessage: string, useJSON = fa
 
   // 🚀 Check emotion keywords for instant response
   const emotionResponse = checkEmotionKeyword(prompt);
-  if (emotionResponse) {
-    responseCache.set(cacheKey, emotionResponse);
-    return emotionResponse;
-  }
+  
   
   if (hasGemini && genAI) {
     try {
