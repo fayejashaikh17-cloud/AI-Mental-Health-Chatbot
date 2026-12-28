@@ -75,11 +75,11 @@ app.use((req, res, next) => {
   // ALWAYS serve the app on port 5001
   // this serves both the API and the client.
   // It is the only port that is not firewalled.
-  const port = 5001;
+ const port = Number(process.env.PORT) || 5001;
   server.listen(
     {
       port,
-      host: "127.0.0.1", // ✅ use localhost instead of 0.0.0.0 for Windows
+      host: "0.0.0.0", // ✅ use localhost instead of 0.0.0.0 for Windows
     },
     () => {
       log(`serving on http://localhost:${port}`);
