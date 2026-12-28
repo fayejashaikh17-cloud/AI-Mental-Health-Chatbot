@@ -133,7 +133,7 @@ async function callAIService(prompt: string, systemMessage: string, useJSON = fa
       // Rate limit protection: delay before each Gemini call to avoid per-minute limits
       await new Promise(resolve => setTimeout(resolve, 1500));
 
-      const model = genAI.getGenerativeModel({ model: "gemini-1.5-flash" });
+      const model = genAI.getGenerativeModel({ model: "gemini-3.5-flash-lite" });
       const fullPrompt = `${systemMessage}\n\nUser: ${prompt}`;
 
       const result = await model.generateContent(fullPrompt);
